@@ -1,0 +1,17 @@
+{
+  "name": "relayer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@mysten/sui": "^1.45.2",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0"
+  }
+}

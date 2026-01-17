@@ -1,0 +1,111 @@
+:root {
+  --bg-dark: #121212;
+  --card-bg: #1e1e1e;
+  --primary: #007bff;
+  --primary-hover: #0056b3;
+  --text-main: #ffffff;
+  --text-dim: #b0b0b0;
+  --success: #28a745;
+}
+
+.App {
+  background-color: var(--bg-dark);
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;    /* Vertical centering */
+  justify-content: center; /* Horizontal centering */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  overflow: hidden;       /* Prevents accidental scrollbars */
+}
+
+.bridge-card {
+  background: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+  width: 100%;
+  max-width: 450px;       /* Responsive width */
+  text-align: center;
+  border: 1px solid #333; /* Adds subtle definition */
+}
+
+.wallet-connect-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.eth-connect {
+  background: #3c3c3d;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.bridge-logic {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+input {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.2rem;
+  outline: none;
+}
+
+.direction-btn {
+  background: none;
+  border: 1px dashed #666;
+  color: var(--text-dim);
+  padding: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.bridge-execute-btn {
+  background: var(--primary);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.bridge-execute-btn:disabled {
+  background: #444;
+  cursor: not-allowed;
+}
+
+.status-box {
+  margin-top: 1.5rem;
+  padding: 10px;
+  background: #151515;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+.status-box span {
+  color: var(--success);
+  font-weight: bold;
+}
